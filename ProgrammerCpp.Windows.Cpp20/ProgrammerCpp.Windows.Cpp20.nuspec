@@ -5,8 +5,10 @@
     <version>1.0.0</version>
     <authors>ProgrammerCpp</authors>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <description>C++ Header-only library.</description>
-    <tags>native C++</tags>
+    <description>A modern C++20 header-only library for Windows API development by ProgrammerCpp (@ProgrammerCpp), providing lightweight RAII wrappers and utilities.</description>
+    <tags>native C++ C++20 Windows Win32 RAII header-only</tags>
+    <license type="expression">MIT</license>
+    <repository type="git" url="https://github.com/youtube-programmercpp/ProgrammerCpp.Windows.Cpp20.git" />
   </metadata>
   <files>
     <file src="include\**\*.*" target="include" />
