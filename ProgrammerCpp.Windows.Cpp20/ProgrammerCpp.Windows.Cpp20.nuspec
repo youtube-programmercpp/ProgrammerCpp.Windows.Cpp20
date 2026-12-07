@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>ProgrammerCpp.Windows.Cpp20</id>
+    <version>1.0.0</version>
+    <authors>ProgrammerCpp</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>C++ Header-only library.</description>
+    <tags>native C++</tags>
+  </metadata>
+  <files>
+    <file src="include\**\*.*" target="include" />
+    <file src="build\native\ProgrammerCpp.Windows.Cpp20.targets" target="build\native\ProgrammerCpp.Windows.Cpp20.targets" />
+  </files>
+</package>

@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProgrammerCpp.Windows.Cpp20.Test/ProgrammerCpp.Windows.Cpp20.Test.vcxproj" />
+  <Project Path="ProgrammerCpp.Windows.Cpp20/ProgrammerCpp.Windows.Cpp20.vcxproj" Id="a777c396-f140-4657-bd74-ce472388e044" />
+</Solution>
